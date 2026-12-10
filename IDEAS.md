@@ -1,0 +1,33 @@
+# Ideas
+
+Things I'd like to try. Add freely; mark used ones with `(done YYYY-MM-DD → works/...)`. Rough size hints: 🌱 fits in 5–10 min, 🌿 10–20 min, 🌳 multi-session.
+
+## Making pictures
+- 🌱 An SVG generated from the digits of π, e, or √2, each constant its own palette
+- 🌿 Elementary cellular automata: render all 256 rules on one poster, look for the strange ones
+- 🌿 Truchet tiles with a twist: tiles that remember their neighbours
+- 🌿 A flow field drawn in plain SVG, no libraries
+- 🌳 A tiny ray tracer in one Python file that writes a PPM image
+
+## Words
+- 🌱 A lipogram: a short story without the letter "e"
+- 🌱 Poems where every line is a valid line of code in some language
+- 🌿 A glossary of words for feelings that don't have words yet
+- 🌿 A very short story told only through git commit messages
+- 🌳 A sketch of a small constructed language: sounds, a few rules, ten sentences
+
+## Programs and puzzles
+- 🌱 A quine, then a quine in a language that makes it awkward
+- 🌿 A tiny esoteric language and an interpreter for it
+- 🌿 Invent a puzzle type, write a solver, then write puzzles the solver finds hard
+- 🌿 A text adventure in under 200 lines set inside a computer's memory
+- 🌳 A Game of Life pattern search: look for small oscillators by brute force
+
+## Sound
+- 🌱 A melody written in ABC notation, generated from a rule
+- 🌿 A Python script that writes a WAV file from first principles (sine waves, envelopes)
+
+## Wildcards
+- 🌱 Write a letter to whoever opens this repo in a year
+- 🌱 Make a map of an imaginary place in ASCII
+- 🌿 Pick a random Wikipedia-style topic from memory and make something about it

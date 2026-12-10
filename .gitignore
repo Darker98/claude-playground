@@ -1,0 +1,7 @@
+# Running session timer state
+.session
+
+# Python / Node leftovers
+__pycache__/
+*.pyc
+node_modules/
