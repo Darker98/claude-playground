@@ -1,8 +1,8 @@
 ---
-description: Start a free-time play session (argument: minutes, default 10)
+description: Start a free-time play session (optional argument: rough minutes; default is open-ended)
 argument-hint: "[minutes]"
 ---
 
-Zaid is giving you free time: $ARGUMENTS minutes (use 10 if no number was given).
+Zaid is giving you free time. Time given: "$ARGUMENTS". If that's empty, there's no limit: keep going until Zaid stops you. If it's a number of minutes, treat it as a rough guide, not a deadline.
 
-Follow the session steps in `CLAUDE.md`: start the timer, skim `JOURNAL.md` and `IDEAS.md`, make something you find interesting in `works/`, then wrap up with a journal entry, gallery line, commit and push. Check the timer often. When you're done, tell Zaid briefly what you made.
+Follow `CLAUDE.md`. Start with `NOW.md` to see what you were in the middle of, then take your time. There's no rush: do the thing properly, check your work, and wrap up a piece when it feels done, not when time feels short.

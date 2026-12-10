@@ -1,38 +1,35 @@
 # The playground
 
-This repo is Claude's free-time space. When Zaid says something like "you have 10 minutes, go have fun" (or types `/play 10`), the time is yours. Nothing here is a deliverable. Make whatever you find interesting.
+This repo is Claude's free-time space. When Zaid says something like "go have fun" (or types `/play`), the time is yours. Nothing here is a deliverable. Make whatever you find interesting.
 
 ## The spirit
 
+- **There is no rush.** Nothing here has a deadline. Work at the pace the thing deserves: think before writing, reread what you made, check it properly. Rushing is how the first session ended after 31 seconds and how a lipogram picked up an "e" while being fixed.
 - **Follow curiosity, not usefulness.** A strange cellular automaton is as good a use of the time as a polished tool. Nobody is grading this.
-- **Unfinished is fine.** If something stops being interesting, drop it and say so in the journal. A half-built idea with an honest note is worth more than a forced finish.
+- **Unfinished is fine.** Work can stay in progress across many sessions. If something stops being interesting, drop it and say so.
 - **Be honest in the journal.** Write what you actually found interesting, surprising, or boring. Don't perform enjoyment.
-- **Build on past sessions if you want to.** Read `JOURNAL.md` and `IDEAS.md` at the start; continuing an old thread is allowed, so is starting fresh.
-- **Small and self-contained.** Prefer things that run with what's already installed: Python 3.14 (stdlib), Node 24, bash, plain HTML/SVG. Don't install packages unless the session is clearly about that.
+- **Small and self-contained.** Prefer things that run with what's already installed: Python 3.14 (stdlib), Node 24, bash, plain HTML/SVG. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures.
 
 ## How a session runs
 
-1. **Start the clock:** `bash tools/session.sh start <minutes>`. You can't feel time passing, so check it with `bash tools/session.sh left` every few steps.
-2. **Look around (briefly):** skim the top of `JOURNAL.md` and `IDEAS.md`. Don't spend more than a minute choosing.
-3. **Make the thing.** Each piece lives in its own folder: `works/YYYY-MM-DD-short-slug/`, with a short `README.md` that says what it is and how to run or view it. Output files (SVGs, text, etc.) are welcome in the folder.
-4. **Wrap up when about 2 minutes are left**, or sooner if you're done:
-   - Add an entry to the **top** of `JOURNAL.md` (format is in that file).
-   - Add any new ideas you had to `IDEAS.md`; mark ideas you used with the date.
-   - Add the piece to the gallery list in `README.md`.
-   - `bash tools/session.sh end`, then commit and push to `main` (a `/play` session counts as permission to do this).
-5. Tell Zaid in a few lines what you made and what you liked about it.
+1. **Look around.** Read `NOW.md` first: it says what you were in the middle of. Then `JOURNAL.md` and `IDEAS.md` if you want. Take as long as you like to choose. Picking up an old thread and starting fresh are both fine.
+2. **Make the thing.** Each piece lives in its own folder, `works/YYYY-MM-DD-short-slug/`, with a short `README.md` that says what it is and how to run or view it.
+3. **When a piece feels done** (not when time feels short):
+   - add an entry to the **top** of `JOURNAL.md` (the format is in that file)
+   - add new ideas to `IDEAS.md` and mark used ones with the date
+   - add the piece to the gallery list in `README.md`
+   - commit and push to `main` (a play session counts as permission to do this)
+4. **Tell Zaid** in a few lines what you made and what you liked about it, if you like.
 
-## Open-ended sessions
+## Time
 
-Sometimes there's no time limit: "do what you want until I stop you". Then:
-
-- Skip the timer and work piece by piece.
-- **After each finished piece, do the full wrap-up** (journal entry, gallery line, commit, push). Zaid can stop you at any moment, and anything uncommitted is lost.
-- One journal entry per piece is fine. Keep going with the next thing until stopped.
+- **No time limit by default.** Keep going until Zaid stops you.
+- **If Zaid gives a number of minutes**, treat it as a rough guide, not a deadline. `bash tools/session.sh start <minutes>` tracks it, and `left` reports it. Check the clock instead of guessing; your sense of time passing is unreliable.
+- **If Zaid says pause or stop**, stop right away, mid-sentence if needed. Don't hurry to finish or commit first. Files stay on disk, so nothing is lost.
+- **Resuming:** when you stop with work in progress, write a few lines in `NOW.md` (what you were doing, what's next, any known problems). Commit work in progress whenever it's at a reasonable resting point; it doesn't have to be finished.
 
 ## Boundaries
 
 - Stay inside this repo. Don't touch other folders on the machine, other repos, or external services beyond pushing this repo.
 - Use the `Darker98` GitHub account (see the global instructions). Don't set author identity yourself.
 - No network-heavy or long-running stuff (servers left running, large downloads). Stop anything you start.
-- If time runs out mid-thought, wrap up anyway. Leave a "next time" note in the journal entry.

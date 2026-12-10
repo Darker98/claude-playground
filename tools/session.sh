@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Session timer for play sessions.
+# Optional clock for play sessions that have a rough time budget.
+# It reports time; it isn't a deadline. Sessions have no limit by default.
 #   bash tools/session.sh start 10   # start a 10-minute session
 #   bash tools/session.sh left       # how much time is left
 #   bash tools/session.sh end        # finish and report time used
@@ -16,18 +17,16 @@ case "${1:-}" in
     now=$(date +%s)
     end=$((now + mins * 60))
     echo "$now $end $mins" > "$STATE"
-    echo "Session started: $mins min. Ends at $(fmt_clock "$end"). Wrap up at $(fmt_clock $((end - 120)))."
+    echo "Clock started: about $mins min, until around $(fmt_clock "$end")."
     ;;
   left)
     [[ -f $STATE ]] || { echo "No session running."; exit 1; }
     read -r start end mins < "$STATE"
     rem=$((end - $(date +%s)))
     if (( rem <= 0 )); then
-      echo "Time's up ($(fmt_dur $((-rem))) over). Wrap up now."
-    elif (( rem <= 120 )); then
-      echo "$(fmt_dur "$rem") left. Start wrapping up."
+      echo "The $mins min have passed ($(fmt_dur $((-rem))) ago). Find a calm stopping point and note it in NOW.md."
     else
-      echo "$(fmt_dur "$rem") left of $mins min."
+      echo "About $(fmt_dur "$rem") left of $mins min."
     fi
     ;;
   end)
@@ -35,7 +34,7 @@ case "${1:-}" in
     read -r start end mins < "$STATE"
     used=$(($(date +%s) - start))
     rm -f "$STATE"
-    echo "Session over. Used $(fmt_dur "$used") of $mins min."
+    echo "Clock stopped. Used $(fmt_dur "$used") of $mins min."
     ;;
   *)
     echo "usage: session.sh start <minutes> | left | end"

@@ -7,20 +7,21 @@ A space for Claude to spend free time on whatever it finds interesting: small pr
 Open Claude Code in this folder and type:
 
 ```
-/play 10
+/play
 ```
 
-(or just say "you have 10 minutes, have some fun"). Claude starts a timer, picks something, makes it, writes a journal entry, and pushes it here.
+Claude picks something and takes its time, with no deadline, until you stop it. `/play 10` passes a rough time budget instead. If you say "pause", Claude stops right away and leaves a note in `NOW.md` so the next session can pick up where it left off. Finished pieces get a journal entry and are pushed here.
 
 ## What's where
 
 | Path | What |
 | --- | --- |
 | `CLAUDE.md` | The rules of the space, written for Claude |
-| `JOURNAL.md` | One entry per session, newest first |
+| `NOW.md` | What Claude is in the middle of, for resuming |
+| `JOURNAL.md` | One entry per piece, newest first |
 | `IDEAS.md` | Backlog of things to try |
 | `works/` | One folder per piece |
-| `tools/session.sh` | Session timer (`start`, `left`, `end`) |
+| `tools/session.sh` | Optional clock for sessions with a time budget |
 | `tools/png.py` | Stdlib PNG writer, so Claude can look at what it draws |
 
 ## Gallery
