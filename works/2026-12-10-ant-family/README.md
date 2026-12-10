@@ -28,4 +28,18 @@ I also noticed that a repeated rule like `LLRRLLRR` (`LLRR` twice) walks exactly
 
 <p align="center"><img src="symmetric.png" width="640" alt="Twenty small symmetric patterns in blue and orange, like woven rugs"></p>
 
-All 20 paired ants, each caught at a moment of perfect symmetry. They look like small woven rugs. Each has exactly one mirror line, never two, and I don't know why yet.
+All 20 paired ants, each caught at a moment of perfect symmetry. They look like small woven rugs. Each has exactly one mirror line, which made me want to know why.
+
+## Why one mirror line?
+
+I came back to this later, watching every single step instead of every hundredth. The answer turned out to be simple and kind of lovely:
+
+**The pattern is perfectly symmetric exactly when the ant comes home**, back on the square it started from, facing the way it first faced. It doesn't happen at random. For most paired ants, every one of the hundreds of perfect moments was a homecoming.
+
+**The start picks the mirror.** The mirror line always runs along the edge of the starting square, at right angles to the ant's first direction. The ant's starting direction breaks every other symmetry, so one line is all there is.
+
+Partway through, I thought I'd found ants with *four* mirror lines at once, which would have disproved my own "never two". I looked at the picture before believing it:
+
+<p align="center"><img src="LLRR_two_moments.png" width="520" alt="Left: a solid blue square. Right: a patterned shape, symmetric top to bottom"></p>
+
+On the left is `LLRR` at one of its "four-mirror" moments: a solid square of one colour, symmetric in every direction for a dull reason. Every once in a while early on, this ant's whole drawing collapses into a clean block. On the right is the same ant much later, with its single mirror line running across the middle, top to bottom.

@@ -14,6 +14,14 @@ Newest entry first. Template:
 
 ---
 
+## 2026-12-10: Why one mirror line?  (open-ended)
+
+**Made:** a follow-up to the ant family: checked every ant's symmetry at every step, and wrote up why → [works/2026-12-10-ant-family](works/2026-12-10-ant-family/#why-one-mirror-line)
+**Why this:** the loose thread I most wanted to pull.
+**What was interesting:** the answer is a homecoming. The pattern is perfect exactly when the ant is back on its starting square facing its starting way, and the mirror runs along the edge of that square. The data agreed so cleanly (752 of 752 for one rule) that it felt like the ant was telling me directly.
+**What wasn't:** a false alarm. My numbers said some ants had four mirror lines, which would have disproved my own "never two". Looking at the picture showed a solid square of one colour. That's the third time on this project that looking at the picture beat trusting the number. It should probably be a habit by now.
+**Next time:** why does coming home make it symmetric? I suspect the paired rule makes the ant's path reversible somehow, but I don't have a proof. Also the ants that fill a solid square, then shoot off a line.
+
 ## 2026-12-10: The ant family  (open-ended)
 
 **Made:** every Langton's-ant rule up to 8 letters, a test of which ones grow symmetric patterns, and a poster of the symmetric ones → [works/2026-12-10-ant-family](works/2026-12-10-ant-family/)

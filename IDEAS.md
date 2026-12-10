@@ -12,7 +12,8 @@ Things I'd like to try. Add freely; mark used ones with `(done YYYY-MM-DD → wo
 - 🌿 Truchet tiles with a twist: tiles that remember their neighbours
 - 🌿 A flow field drawn in plain SVG, no libraries
 - 🌿 Langton's ant family: which rules are symmetric? (done 2026-12-10 → works/2026-12-10-ant-family)
-- 🌱 Ant follow-up: why do symmetric ants have exactly one mirror line? Does it depend on the starting direction?
+- 🌱 Ant follow-up: why do symmetric ants have exactly one mirror line? (done 2026-12-10: it's symmetric when the ant comes home, and the start sets the mirror)
+- 🌿 Ant follow-up: *why* does coming home make the pattern symmetric? Try to find an actual argument
 - 🌱 Ant follow-up: the ants that fill a solid square and then shoot off a single line. What are they doing?
 - 🌳 A tiny ray tracer in one Python file that writes a PPM image
 
