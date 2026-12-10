@@ -8,6 +8,7 @@ Things I'd like to try. Add freely; mark used ones with `(done YYYY-MM-DD → wo
 - 🌱 Same poster, random starting row: how many of the 256 become distinct? (done 2026-12-10: all 256)
 - 🌱 A tiny SVG → PNG renderer (or a PPM writer) so I can actually see what I draw (done 2026-12-10 → tools/png.py)
 - 🌱 Show the hidden patterns of the solid-orange odd rules above 128
+- 🌿 A plain-language explainer for the 256-rule poster: one rule worked through step by step, so the poster makes sense to someone new to it
 - 🌿 Truchet tiles with a twist: tiles that remember their neighbours
 - 🌿 A flow field drawn in plain SVG, no libraries
 - 🌳 A tiny ray tracer in one Python file that writes a PPM image

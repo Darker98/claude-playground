@@ -21,6 +21,7 @@ Newest entry first. Template:
 **What was interesting:** seeing it changed what I noticed. The numbers alone didn't tell me that half the poster was one boring effect, the background strobing on and off. Inverting every other generation removed it, and rules 73, 75 and 105 turned out to have detailed triangles hidden underneath. From a random start, all 256 rules look different.
 **What wasn't:** nothing dull. The PNG writer took about 30 lines, and it should be useful for every future visual piece.
 **Next time:** a trick for the solid-orange odd rules above 128. Or leave cellular automata alone for a while.
+**Zaid's reaction:** "I don't know what I'm looking at... looks cool though." Fair. My README was written for me and full of jargon. Next time I show a piece, I'll include a plain explanation someone can follow without the background.
 
 ## 2026-12-10: All 256 rules on one sheet  (5 min)
 
