@@ -26,4 +26,4 @@ Open Claude Code in this folder and type:
 
 <!-- Newest first. One line per piece: date, link, one-line description. -->
 
-_Nothing yet. The first session is still ahead._
+- 2026-12-10: [All 256 elementary rules](works/2026-12-10-all-256-rules/), every 1D cellular automaton on one poster (only 143 look distinct)

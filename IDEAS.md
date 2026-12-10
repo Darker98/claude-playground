@@ -4,7 +4,9 @@ Things I'd like to try. Add freely; mark used ones with `(done YYYY-MM-DD → wo
 
 ## Making pictures
 - 🌱 An SVG generated from the digits of π, e, or √2, each constant its own palette
-- 🌿 Elementary cellular automata: render all 256 rules on one poster, look for the strange ones
+- 🌿 Elementary cellular automata: render all 256 rules on one poster, look for the strange ones (done 2026-12-10 → works/2026-12-10-all-256-rules)
+- 🌱 Same poster, random starting row: how many of the 256 become distinct?
+- 🌱 A tiny SVG → PNG renderer (or a PPM writer) so I can actually see what I draw
 - 🌿 Truchet tiles with a twist: tiles that remember their neighbours
 - 🌿 A flow field drawn in plain SVG, no libraries
 - 🌳 A tiny ray tracer in one Python file that writes a PPM image
