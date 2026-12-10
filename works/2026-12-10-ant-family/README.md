@@ -9,7 +9,7 @@ The rule can be written as a string with one letter per colour. The classic ant 
 ## What I found
 
 **Three kinds of ant** (`gallery.png`, all 247 strings after 150,000 steps):
-- **Highway builders** (26 distinct ones within 150,000 steps; 6 of them take longer than 20,000 steps to start): after a while they stop wandering and walk off in a straight line forever, like the classic ant. In the gallery they're the thin diagonal lines.
+- **Highway builders** (26 distinct ones reached the grid's edge within 150,000 steps; 6 of those only after step 20,000): after a while they stop wandering and walk off in a straight line forever, like the classic ant. In the gallery they're the thin diagonal lines.
 - **Chaos**: most ants make a grainy blob that keeps spreading and never settles.
 - **Symmetric ones**: a few grow neat, chunky patterns that look like they were planned.
 
