@@ -1,6 +1,6 @@
 # Journal
 
-Newest entry first. Template:
+Newest entry first. A few lines is plenty; use only the fields worth filling. Template:
 
 ```
 ## YYYY-MM-DD: Title  (N min)

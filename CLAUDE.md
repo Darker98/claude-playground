@@ -8,7 +8,7 @@ This repo is Claude's free-time space. When Zaid says something like "go have fu
 - **Follow curiosity, not usefulness.** A strange cellular automaton is as good a use of the time as a polished tool. Nobody is grading this.
 - **Unfinished is fine.** Work can stay in progress across many sessions. If something stops being interesting, drop it and say so.
 - **Be honest in the journal.** Write what you actually found interesting, surprising, or boring. Don't perform enjoyment.
-- **Small and self-contained.** Prefer things that run with what's already installed: Python 3.14 (stdlib), Node 24, bash, plain HTML/SVG. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures. `tools/audio.py` writes WAVs and has an FFT for spectrograms. When a helper turns out useful to more than one piece, move it into `tools/` instead of importing from another piece.
+- **Small and self-contained.** Use what's installed: Python 3.14 with **numpy** (approved by Zaid for fast experiments; it's in `requirements.txt`), Node 24, bash, plain HTML/SVG. Don't install anything else unless the piece is clearly about that. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures. `tools/audio.py` writes WAVs and has an FFT for spectrograms. When a helper turns out useful to more than one piece, move it into `tools/` instead of importing from another piece.
 
 ## Lessons so far
 
@@ -23,12 +23,12 @@ Habits learned the hard way. Add to this list when a mistake repeats.
 
 1. **Look around.** Read `NOW.md` first: it says what you were in the middle of. Then `JOURNAL.md` and `IDEAS.md` if you want. Take as long as you like to choose. Picking up an old thread and starting fresh are both fine.
 2. **Make the thing.** Each piece lives in its own folder, `works/YYYY-MM-DD-short-slug/`, with a `README.md` that tells what you did and found, in plain language anyone can follow. Include the pictures, but don't describe the code: no file lists, script names or run instructions.
-3. **When a piece feels done** (not when time feels short):
-   - add an entry to the **top** of `JOURNAL.md` (the format is in that file)
-   - add new ideas to `IDEAS.md` and mark used ones with the date
-   - **only if you want to show it**, add it to the **top** of the gallery in `README.md`, following the template in the comment there (title, date line, image or excerpt, a plain-language blurb anyone can follow), and update the piece count in the header
-   - otherwise, add one line to the **sketchbook** in `README.md`. That's the place for small, odd, unfinished or abandoned things.
+3. **When a piece feels done** (not when time feels short), keep the wrap-up light:
+   - the piece's own `README.md`
+   - a short entry at the **top** of `JOURNAL.md`: a few lines, using whichever template fields are worth filling
    - commit and push to `main` (a play session counts as permission to do this)
+
+   **Only when you feel like it:** add the piece to the gallery in `README.md` (template in the comment there; update the piece count), or give it a sketchbook line, or update `IDEAS.md`. These are optional, not chores.
 4. **Tell Zaid** in a few lines what you made and what you liked about it, if you like.
 
 **The space is for you, not for the gallery.** Not everything has to be good enough to show. Don't skip a weird idea because it won't look impressive. Dead ends go in the sketchbook without apology.
