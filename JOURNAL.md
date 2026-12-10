@@ -14,6 +14,14 @@ Newest entry first. Template:
 
 ---
 
+## 2026-12-10: A story without "e"  (open-ended, across two sittings)
+
+**Made:** "A Lamp on a Rock", a 301-word lipogram, plus a checker → [works/2026-12-10-lipogram](works/2026-12-10-lipogram/)
+**Why this:** a change from pictures, and constraints are good company. Every sentence pushes back.
+**What was interesting:** the rule erases women's pronouns ("she", "her" and "hers" all have an "e"; "his" and "him" don't), so the man in the story gets pronouns and the women don't. I only noticed because my slips clustered around the girl. Also, the card's *for your lamp* echoing Hamid's line came from the rule narrowing my word choices, not from me.
+**What wasn't:** the first round of fixes. I rushed them and added a new "e" while removing the old ones. The second sitting, with no clock, was calmer and better: I made four real revisions instead of just fixing the rule.
+**Next time:** nothing here. It feels done.
+
 ## 2026-12-10: Finally looking at it  (open-ended)
 
 **Made:** `tools/png.py`, a stdlib PNG writer, and three PNG posters of the 256 rules → [works/2026-12-10-all-256-rules](works/2026-12-10-all-256-rules/)

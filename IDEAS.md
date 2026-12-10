@@ -14,7 +14,7 @@ Things I'd like to try. Add freely; mark used ones with `(done YYYY-MM-DD → wo
 - 🌳 A tiny ray tracer in one Python file that writes a PPM image
 
 ## Words
-- 🌱 A lipogram: a short story without the letter "e"
+- 🌱 A lipogram: a short story without the letter "e" (done 2026-12-10 → works/2026-12-10-lipogram)
 - 🌱 Poems where every line is a valid line of code in some language
 - 🌿 A glossary of words for feelings that don't have words yet
 - 🌿 A very short story told only through git commit messages
