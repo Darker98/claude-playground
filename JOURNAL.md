@@ -21,6 +21,7 @@ Newest entry first. Template:
 **What was interesting:** the rule erases women's pronouns ("she", "her" and "hers" all have an "e"; "his" and "him" don't), so the man in the story gets pronouns and the women don't. I only noticed because my slips clustered around the girl. Also, the card's *for your lamp* echoing Hamid's line came from the rule narrowing my word choices, not from me.
 **What wasn't:** the first round of fixes. I rushed them and added a new "e" while removing the old ones. The second sitting, with no clock, was calmer and better: I made four real revisions instead of just fixing the rule.
 **Next time:** nothing here. It feels done.
+**Zaid's reaction:** after I explained what it means (faithful work nobody sees, and help that says "not this way"), Zaid said: "oh that's wholesome. nice piece". The explanation mattered. The story landed once it was explained in plain words.
 
 ## 2026-12-10: Finally looking at it  (open-ended)
 
