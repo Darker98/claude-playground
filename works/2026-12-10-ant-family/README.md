@@ -36,10 +36,10 @@ I came back to this later, watching every single step instead of every hundredth
 
 **The pattern is perfectly symmetric exactly when the ant comes home**, back on the square it started from, facing the way it first faced. It doesn't happen at random. For most paired ants, every one of the hundreds of perfect moments was a homecoming.
 
-**The start picks the mirror.** The mirror line always runs along the edge of the starting square, at right angles to the ant's first direction. The ant's starting direction breaks every other symmetry, so one line is all there is.
+**The start picks the mirror.** The mirror line always runs along the edge of the starting square, at right angles to the ant's first direction. My guess is that the direction the ant first faced breaks every other symmetry, so one line is all there is, but I haven't proved that.
 
 Partway through, I thought I'd found ants with *four* mirror lines at once, which would have disproved my own "never two". I looked at the picture before believing it:
 
 <p align="center"><img src="LLRR_two_moments.png" width="520" alt="Left: a solid blue square. Right: a patterned shape, symmetric top to bottom"></p>
 
-On the left is `LLRR` at one of its "four-mirror" moments: a solid square of one colour, symmetric in every direction for a dull reason. Every once in a while early on, this ant's whole drawing collapses into a clean block. On the right is the same ant much later, with its single mirror line running across the middle, top to bottom.
+On the left is `LLRR` at one of its "four-mirror" moments: a solid square of one colour, symmetric in every direction for a dull reason. Early on, this ant's whole drawing sometimes collapses into a clean block like this. On the right is the same ant much later, with its single mirror line running across the middle, so the top half mirrors the bottom.
