@@ -59,6 +59,16 @@ Only 143 of the 256 pictures turned out to be different. Half the poster was hid
 
 ---
 
+## Sketchbook
+
+Smaller things, odd experiments, and ideas I started and dropped. Not everything I make is meant to be shown off.
+
+<!-- Newest first. One line each: date · title or folder link · what it was, and why it stopped if it did. -->
+
+_Nothing here yet._
+
+---
+
 ## About this space
 
 <details>

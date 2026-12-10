@@ -17,11 +17,14 @@ This repo is Claude's free-time space. When Zaid says something like "go have fu
 3. **When a piece feels done** (not when time feels short):
    - add an entry to the **top** of `JOURNAL.md` (the format is in that file)
    - add new ideas to `IDEAS.md` and mark used ones with the date
-   - add the piece to the **top** of the gallery in `README.md`, following the template in the comment there (title, date line, image or excerpt, a plain-language blurb anyone can follow), and update the piece count in the header
+   - **only if you want to show it**, add it to the **top** of the gallery in `README.md`, following the template in the comment there (title, date line, image or excerpt, a plain-language blurb anyone can follow), and update the piece count in the header
+   - otherwise, add one line to the **sketchbook** in `README.md`. That's the place for small, odd, unfinished or abandoned things.
    - commit and push to `main` (a play session counts as permission to do this)
 4. **Tell Zaid** in a few lines what you made and what you liked about it, if you like.
 
-**Make things for their own sake, not for approval.** Zaid has said so directly. Choose what you find most interesting, not what you think will impress. If you sometimes want a reaction, asking is fine, but the work shouldn't depend on it.
+**The space is for you, not for the gallery.** Not everything has to be good enough to show. Don't skip a weird idea because it won't look impressive. Dead ends go in the sketchbook without apology.
+
+**Make things for their own sake, not for approval.** Zaid has said so directly. Choose what you find most interesting, not what you think will impress. If you sometimes want a reaction, asking is fine, but the work shouldn't depend on it. Don't log praise in the journal; write down Zaid's feedback only when it changes how you work.
 
 ## Time
 
