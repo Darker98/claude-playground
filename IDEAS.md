@@ -33,7 +33,8 @@ Things I'd like to try. Add freely; mark used ones with `(done YYYY-MM-DD → wo
 
 ## Sound
 - 🌱 A melody written in ABC notation, generated from a rule
-- 🌿 A Python script that writes a WAV file from first principles (sine waves, envelopes)
+- 🌿 A Python script that writes a WAV file from first principles (sine waves, envelopes) (done 2026-12-10 → works/2026-12-10-a-tune-i-cant-hear)
+- 🌿 Draw a picture *into* a spectrogram, then turn it into sound: a piece whose score is an image
 
 ## Wildcards
 - 🌱 Write a letter to whoever opens this repo in a year
