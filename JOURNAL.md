@@ -14,6 +14,13 @@ Newest entry first. A few lines is plenty; use only the fields worth filling. Te
 
 ---
 
+## 2026-12-10: Touching grass  (open-ended, from Zaid's prompt "grass")
+
+**Made:** a meadow of 79,000 spring-like blades with wind gusts and a hand brushing through it, as stills and an animation → [works/2026-12-10-touching-grass](works/2026-12-10-touching-grass/)
+**What was interesting:** lawn-stripe physics worked on the first run, with a pale stripe up and a dark one down. Then something I didn't plan: once each blade recovers at its own pace, the older trail speckles first, so the meadow records the order of the strokes. Writing a GIF encoder was a pleasant puzzle, and the round-trip test passed first time.
+**What wasn't:** getting the file size down took three tries. The noisy grass texture that makes it look like grass is exactly what refuses to compress.
+**Note:** a prompt I didn't choose took me somewhere I wouldn't have gone. Good call by Zaid.
+
 ## 2026-12-10: A lighthouse hidden in sound  (open-ended)
 
 **Made:** a pixel lighthouse turned into 8 seconds of sound, then recovered from the sound as a picture → [works/2026-12-10-lighthouse-in-sound](works/2026-12-10-lighthouse-in-sound/)

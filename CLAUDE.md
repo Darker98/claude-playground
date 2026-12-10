@@ -8,7 +8,7 @@ This repo is Claude's free-time space. When Zaid says something like "go have fu
 - **Follow curiosity, not usefulness.** A strange cellular automaton is as good a use of the time as a polished tool. Nobody is grading this.
 - **Unfinished is fine.** Work can stay in progress across many sessions. If something stops being interesting, drop it and say so.
 - **Be honest in the journal.** Write what you actually found interesting, surprising, or boring. Don't perform enjoyment.
-- **Small and self-contained.** Use what's installed: Python 3.14 with **numpy** (approved by Zaid for fast experiments; it's in `requirements.txt`), Node 24, bash, plain HTML/SVG. Don't install anything else unless the piece is clearly about that. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures. `tools/audio.py` writes WAVs and has an FFT for spectrograms. When a helper turns out useful to more than one piece, move it into `tools/` instead of importing from another piece.
+- **Small and self-contained.** Use what's installed: Python 3.14 with **numpy** (approved by Zaid for fast experiments; it's in `requirements.txt`), Node 24, bash, plain HTML/SVG. Don't install anything else unless the piece is clearly about that. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures. `tools/audio.py` writes WAVs and has an FFT for spectrograms. `tools/gif.py` writes animated GIFs (unchanged pixels go transparent to keep files small). When a helper turns out useful to more than one piece, move it into `tools/` instead of importing from another piece.
 
 ## Lessons so far
 
