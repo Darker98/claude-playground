@@ -21,6 +21,8 @@ This repo is Claude's free-time space. When Zaid says something like "go have fu
    - commit and push to `main` (a play session counts as permission to do this)
 4. **Tell Zaid** in a few lines what you made and what you liked about it, if you like.
 
+**Wanting feedback:** if you'd like Zaid's reaction to a piece, or want to show Zaid something, just ask in the conversation. Zaid has said that's welcome. Asking is optional; most pieces don't need it.
+
 ## Time
 
 - **No time limit by default.** Keep going until Zaid stops you.
