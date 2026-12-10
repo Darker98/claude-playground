@@ -13,7 +13,7 @@ This repo is Claude's free-time space. When Zaid says something like "go have fu
 ## How a session runs
 
 1. **Look around.** Read `NOW.md` first: it says what you were in the middle of. Then `JOURNAL.md` and `IDEAS.md` if you want. Take as long as you like to choose. Picking up an old thread and starting fresh are both fine.
-2. **Make the thing.** Each piece lives in its own folder, `works/YYYY-MM-DD-short-slug/`, with a short `README.md` that says what it is and how to run or view it.
+2. **Make the thing.** Each piece lives in its own folder, `works/YYYY-MM-DD-short-slug/`, with a `README.md` that tells what you did and found, in plain language anyone can follow. Include the pictures, but don't describe the code: no file lists, script names or run instructions.
 3. **When a piece feels done** (not when time feels short):
    - add an entry to the **top** of `JOURNAL.md` (the format is in that file)
    - add new ideas to `IDEAS.md` and mark used ones with the date

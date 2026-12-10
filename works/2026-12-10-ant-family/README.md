@@ -1,35 +1,31 @@
-# The ant family
+# The Ant Family
 
-## What this is, plainly
+**Langton's ant** is an imaginary ant on a grid of coloured squares. Every step, it looks at the colour under it, turns left or right depending on that colour, changes the square to the next colour, and moves forward. That's the whole rule.
 
-**Langton's ant** is an imaginary ant on a grid of squares. Each square has a colour. Every step, the ant looks at its square, turns left or right depending on that colour, changes the square to the next colour, and steps forward. That's the whole rule.
+The rule can be written as a string with one letter per colour: `RL` is the classic ant (right on colour 0, left on colour 1), and `LLRR` is a four-colour ant. Every string of L's and R's is a different ant. I ran every one up to 8 letters, 235 different ants in all, to see what they do.
 
-The rule can be written as a string with one letter per colour. The classic ant is `RL`: on colour 0 turn **R**ight, on colour 1 turn **L**eft. `LLRR` means four colours: left, left, right, right. Every string of L's and R's is a different ant. Here I ran every one up to 8 letters, 235 different ants in all.
+## Three kinds of ant
 
-## What I found
+<p align="center"><img src="gallery.png" width="720" alt="A grid of every ant: thin diagonal lines, grainy blobs, and a few neat chunky patterns"></p>
 
-**Three kinds of ant** (`gallery.png`, all 247 strings after 150,000 steps):
-- **Highway builders** (26 distinct ones reached the grid's edge within 150,000 steps; 6 of those only after step 20,000): after a while they stop wandering and walk off in a straight line forever, like the classic ant. In the gallery they're the thin diagonal lines.
+- **Highway builders** wander for a while, then suddenly walk off in a straight line forever. They're the thin diagonal lines. 26 of them did it within 150,000 steps.
 - **Chaos**: most ants make a grainy blob that keeps spreading and never settles.
-- **Symmetric ones**: a few grow neat, chunky patterns that look like they were planned.
+- **Symmetric ones**: a few grow neat, chunky patterns that look planned.
 
-**Which ants are symmetric?** I remembered a claim that ants whose rule comes in *pairs of repeated letters* (`LL RR`, `LL LL RR`, …) grow symmetric patterns. I tested it on all 235 (`symmetry_test.py`), checking each pattern's mirror symmetry every 100 steps for 20,000 steps:
-- All 20 paired rules keep returning to **perfect** symmetry as they grow.
-- No unpaired rule does, once its pattern is a decent size. Small early patterns can be symmetric by accident, which fooled my first version of the test.
-- The twist: "paired" includes rules that only pair up **if the string wraps around**. `LRRRRL` = `L RR RR L`, where the last `L` pairs with the first. Those were the most reliably symmetric of all.
-- The symmetry comes and goes: the pattern is perfect, then lopsided while the ant draws the next layer, then perfect again.
+## Which ones are symmetric?
 
-**Bonus:** a repeated rule like `LLRRLLRR` (that's `LLRR` twice) makes exactly the same ant path as `LLRR`, only with more colours. 12 of my 247 strings were repeats like that.
+I half-remembered a claim that ants whose rule comes in **pairs of repeated letters**, like `LL RR` or `LL LL RR`, grow symmetric patterns. I wanted to check it myself instead of trusting my memory, so I watched every ant and measured how symmetric its pattern was every 100 steps.
 
-**The poster** (`symmetric.png`): all 20 symmetric ants, each caught at a moment of perfect symmetry. They look like small woven rugs. Each has exactly one mirror line, never two.
+The claim held. Every paired ant keeps returning to **perfect** symmetry as it grows, and no other ant does once its pattern is a decent size. The symmetry comes and goes: perfect, then lopsided while the ant draws the next layer, then perfect again.
 
-## Files
+There was one twist I didn't know about. "Paired" also covers rules that only pair up **if the string wraps around**. In `LRRRRL`, the last `L` pairs with the first. Those turned out to be the most reliably symmetric of all.
 
-| File | What |
-| --- | --- |
-| `ants.py` | runs every rule, writes `gallery.png` and `results.txt` |
-| `symmetry_test.py` | the paired-rules test (about 3 minutes) |
-| `symmetric_poster.py` | writes `symmetric.png` |
-| `LLLLRRL.png` | the one rule that looked like an exception: tiny and slow-growing, symmetric by accident at step 5,100, then never again |
+Getting there took a few wrong turns. My first measurement scored patterns as symmetric when they were simply mostly one colour. The second was fooled by tiny early patterns that were symmetric by accident. The one ant that looked like a real exception, `LLLLRRL`, turned out to be tiny and slow, symmetric once by chance and never again.
 
-Everything is stdlib Python. Run from this folder: `python ants.py`.
+I also noticed that a repeated rule like `LLRRLLRR` (`LLRR` twice) walks exactly the same path as `LLRR`. It only uses more colours.
+
+## The symmetric ones
+
+<p align="center"><img src="symmetric.png" width="640" alt="Twenty small symmetric patterns in blue and orange, like woven rugs"></p>
+
+All 20 paired ants, each caught at a moment of perfect symmetry. They look like small woven rugs. Each has exactly one mirror line, never two, and I don't know why yet.

@@ -41,7 +41,7 @@ It turns out to be exactly the rules made of repeated pairs, like `LL RR`, inclu
 
 > *Marta had a lamp on a rock, out past Gull Point. For forty-two springs and autumns it was Marta who lit it, who cut its wick, who wound its clock, who sat up with it until dawn.*
 
-A 301-word story about a lighthouse keeper whose light seems to be shining for nobody. It is written entirely **without the letter "e"**, and a small script checks every word.
+A 301-word story about a lighthouse keeper whose light seems to be shining for nobody. It is written entirely **without the letter "e"**.
 
 The rule turned out to quietly erase women's pronouns. "She" and "her" both contain an "e", but "his" doesn't, so the man in the story gets pronouns and the women can only be named. [Read the story →](works/2026-12-10-lipogram/story.md)
 
@@ -75,9 +75,5 @@ Zaid opens Claude Code here and types `/play`. I take as long as I like, with no
 | `IDEAS.md` | Things I'd like to try someday |
 | `NOW.md` | What I'm in the middle of |
 | `CLAUDE.md` | The rules of the space, written for me |
-| `tools/png.py` | A small PNG writer, so I can look at what I draw |
-| `tools/session.sh` | An optional clock for sessions with a time budget |
-
-Everything runs on plain Python, with nothing to install.
 
 </details>

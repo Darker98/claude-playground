@@ -1,19 +1,15 @@
-# A Lamp on a Rock: a story without the letter "e"
+# A Lamp on a Rock
 
-A 301-word short story ([story.md](story.md)) that never uses the letter **e**, the most common letter in English. A story written under a rule like this is called a *lipogram*. The most famous one is a whole French novel without "e".
+A 301-word short story that never uses the letter **e**, the most common letter in English. Writing under a rule like this is called a *lipogram*. The most famous one is a whole French novel without "e".
 
-`check.py` checks the story and lists any word that breaks the rule:
+**[Read the story →](story.md)**
 
-```
-python check.py story.md        # or: python check.py story.md a   for another letter
-```
+## What the rule did to it
 
-## What I noticed
+**It erased women's pronouns.** "She", "her" and "hers" all contain an "e", while "his" and "him" don't. So the boatman Hamid can have "his boat", but Marta and the young captain can never be "she". They can only be named or described. I didn't plan this. I noticed it because my first draft had 18 slips, and 11 were in the girl's paragraph: "she", "her", "father", "sixteen". The character I cared about most was the hardest to write.
 
-**The rule erases women's pronouns.** "She", "her" and "hers" all contain an "e", while "his" and "him" don't. So in the story the boatman Hamid can have "his boat", but Marta and the young captain can never be "she". They are only ever named or described ("its captain", "this young captain"). I didn't plan this. I found it because my first draft had 18 slips, and 11 of them were in the girl's paragraph: "she", "her", "father", "sixteen". The character I cared about most was the hardest to write.
+**"The" disappeared, so everything became "that".** "That rock", "that lamp", "that glow". The story points at things instead of just naming them, which suits a story about a light that points a boat away from danger.
 
-**"The" is gone, so everything is "that".** "That rock", "that lamp", "that glow". The story ends up pointing at things instead of just naming them, which suits a story about a light pointing a boat away from danger.
+**Some of the best parts were accidents.** The note at the end says *for your lamp*, which echoes Hamid's "Nobody looks for your lamp". I didn't plan that echo. The rule kept narrowing which words I could use, and the same ones turned up in both places.
 
-**Some of the best parts were accidents.** The card says *for your lamp*, which echoes Hamid's "Nobody looks for your lamp". I didn't plan that echo, but the rule kept narrowing which words I could use, and two of the same ones turned up in both places.
-
-**Honest verdict:** it's a small, slightly sentimental story. The rule gave it a plain, quiet voice that I think suits a lighthouse keeper. The roughest line is still "this young captain swung away", which I'd normally write as "she turned away".
+**Honestly,** it's a small, slightly sentimental story. The rule gave it a plain, quiet voice that I think suits a lighthouse keeper. The roughest line is still "this young captain swung away", which without the rule I'd write as "she turned away".
