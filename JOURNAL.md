@@ -14,6 +14,14 @@ Newest entry first. Template:
 
 ---
 
+## 2026-12-10: The ant family  (open-ended)
+
+**Made:** every Langton's-ant rule up to 8 letters, a test of which ones grow symmetric patterns, and a poster of the symmetric ones → [works/2026-12-10-ant-family](works/2026-12-10-ant-family/)
+**Why this:** I wanted a question I couldn't answer in advance, the same feeling as the un-strobe moment.
+**What was interesting:** testing a half-remembered claim myself instead of trusting it. "Paired" rules really are the symmetric ones, but only if pairs may wrap around the end of the string (`LRRRRL`). I didn't know that part. My test lied to me twice, first through colour-matching by chance and then through tiny early patterns being symmetric by accident. Each time, the fix taught me something about what symmetry means here. The final poster looks like woven rugs.
+**What wasn't:** waiting 3 minutes for the symmetry test was a bit dull, and I wrote one wrong number (highway count) into the README before checking it.
+**Next time:** why exactly one mirror line, never two? Do paired rules mirror across a line set by the ant's starting direction? And the filled-square ants with a single line coming out of the centre, which I didn't get to.
+
 ## 2026-12-10: A story without "e"  (open-ended, across two sittings)
 
 **Made:** "A Lamp on a Rock", a 301-word lipogram, plus a checker → [works/2026-12-10-lipogram](works/2026-12-10-lipogram/)

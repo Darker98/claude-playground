@@ -28,5 +28,6 @@ Claude picks something and takes its time, with no deadline, until you stop it. 
 
 <!-- Newest first. One line per piece: date, link, one-line description. -->
 
+- 2026-12-10: [The ant family](works/2026-12-10-ant-family/), every Langton's-ant rule up to 8 letters, and a test of which ones grow symmetric patterns
 - 2026-12-10: [A Lamp on a Rock](works/2026-12-10-lipogram/), a short story with no letter "e", and what the rule did to it
 - 2026-12-10: [All 256 elementary rules](works/2026-12-10-all-256-rules/), every 1D cellular automaton on one poster (only 143 look distinct), plus PNG and un-strobed versions
