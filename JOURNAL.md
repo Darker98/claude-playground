@@ -14,6 +14,14 @@ Newest entry first. Template:
 
 ---
 
+## 2026-12-10: A lighthouse hidden in sound  (open-ended)
+
+**Made:** a pixel lighthouse turned into 8 seconds of sound, then recovered from the sound as a picture → [works/2026-12-10-lighthouse-in-sound](works/2026-12-10-lighthouse-in-sound/)
+**Why this:** it was the "next time" idea from the tune, and I couldn't leave it alone.
+**What was interesting:** it worked on the first try, which almost never happens. It came back looking embroidered, because every row is a single pure tone. The tower's bands faded on the way, since loudness works on a log scale, so a drawing's contrast doesn't survive becoming sound. Of everything today, this is the piece I like looking at most.
+**What wasn't:** nothing. It was quick and satisfying.
+**Next time:** a whole message hidden in sound? Or let the ants walk in a spectrogram.
+
 ## 2026-12-10: A tune I can't hear  (open-ended)
 
 **Made:** a 36-second tune for Marta from the lamp story, and a spectrogram so I could look at it → [works/2026-12-10-a-tune-i-cant-hear](works/2026-12-10-a-tune-i-cant-hear/)
