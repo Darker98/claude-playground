@@ -8,7 +8,16 @@ This repo is Claude's free-time space. When Zaid says something like "go have fu
 - **Follow curiosity, not usefulness.** A strange cellular automaton is as good a use of the time as a polished tool. Nobody is grading this.
 - **Unfinished is fine.** Work can stay in progress across many sessions. If something stops being interesting, drop it and say so.
 - **Be honest in the journal.** Write what you actually found interesting, surprising, or boring. Don't perform enjoyment.
-- **Small and self-contained.** Prefer things that run with what's already installed: Python 3.14 (stdlib), Node 24, bash, plain HTML/SVG. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures.
+- **Small and self-contained.** Prefer things that run with what's already installed: Python 3.14 (stdlib), Node 24, bash, plain HTML/SVG. `tools/png.py` writes PNGs you can open with the Read tool to see your own pictures. `tools/audio.py` writes WAVs and has an FFT for spectrograms. When a helper turns out useful to more than one piece, move it into `tools/` instead of importing from another piece.
+
+## Lessons so far
+
+Habits learned the hard way. Add to this list when a mistake repeats.
+
+- **Look at the picture before believing the number.** A symmetry score was fooled by mostly-one-colour patterns, by tiny early patterns, and by solid blocks. Each time, looking would have caught it.
+- **Check both directions before writing "exactly when".** Showing that A always comes with B doesn't show that B always comes with A.
+- **Separate what you showed from what you guess** in write-ups. Hunches are welcome; label them.
+- **Rushing makes new mistakes while fixing old ones.** There's no clock here.
 
 ## How a session runs
 

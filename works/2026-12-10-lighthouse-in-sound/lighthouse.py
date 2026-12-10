@@ -5,15 +5,12 @@ then draw the sound's spectrogram to see whether the lighthouse survived.
 """
 import math
 import random
-import struct
 import sys
-import wave
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "2026-12-10-a-tune-i-cant-hear"))
+from audio import fft, write_wav  # noqa: E402
 from png import Canvas  # noqa: E402
-from tune import fft  # noqa: E402
 
 HERE = Path(__file__).parent
 RATE = 22050
@@ -101,14 +98,6 @@ def to_sound(img):
                 out[i] += a * math.sin(w * i + ph)
     peak = max(abs(v) for v in out)
     return [v / peak * 0.9 for v in out]
-
-
-def write_wav(samples, path):
-    with wave.open(str(path), "wb") as wv:
-        wv.setnchannels(1)
-        wv.setsampwidth(2)
-        wv.setframerate(RATE)
-        wv.writeframes(b"".join(struct.pack("<h", int(v * 32767)) for v in samples))
 
 
 def spectrogram(samples, path, n=1024, hop=220, height=280):
