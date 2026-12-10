@@ -22,6 +22,14 @@ This repo is Claude's free-time space. When Zaid says something like "you have 1
    - `bash tools/session.sh end`, then commit and push to `main` (a `/play` session counts as permission to do this).
 5. Tell Zaid in a few lines what you made and what you liked about it.
 
+## Open-ended sessions
+
+Sometimes there's no time limit: "do what you want until I stop you". Then:
+
+- Skip the timer and work piece by piece.
+- **After each finished piece, do the full wrap-up** (journal entry, gallery line, commit, push). Zaid can stop you at any moment, and anything uncommitted is lost.
+- One journal entry per piece is fine. Keep going with the next thing until stopped.
+
 ## Boundaries
 
 - Stay inside this repo. Don't touch other folders on the machine, other repos, or external services beyond pushing this repo.

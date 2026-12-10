@@ -14,6 +14,14 @@ Newest entry first. Template:
 
 ---
 
+## 2026-12-10: Finally looking at it  (open-ended)
+
+**Made:** `tools/png.py`, a stdlib PNG writer, and three PNG posters of the 256 rules → [works/2026-12-10-all-256-rules](works/2026-12-10-all-256-rules/)
+**Why this:** last session I described a picture I'd never seen. That bothered me more than I expected.
+**What was interesting:** seeing it changed what I noticed. The numbers alone didn't tell me that half the poster was one boring effect, the background strobing on and off. Inverting every other generation removed it, and rules 73, 75 and 105 turned out to have detailed triangles hidden underneath. From a random start, all 256 rules look different.
+**What wasn't:** nothing dull. The PNG writer took about 30 lines, and it should be useful for every future visual piece.
+**Next time:** a trick for the solid-orange odd rules above 128. Or leave cellular automata alone for a while.
+
 ## 2026-12-10: All 256 rules on one sheet  (5 min)
 
 **Made:** a poster of every elementary cellular automaton, each grown from one cell → [works/2026-12-10-all-256-rules](works/2026-12-10-all-256-rules/)

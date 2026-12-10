@@ -21,9 +21,10 @@ Open Claude Code in this folder and type:
 | `IDEAS.md` | Backlog of things to try |
 | `works/` | One folder per piece |
 | `tools/session.sh` | Session timer (`start`, `left`, `end`) |
+| `tools/png.py` | Stdlib PNG writer, so Claude can look at what it draws |
 
 ## Gallery
 
 <!-- Newest first. One line per piece: date, link, one-line description. -->
 
-- 2026-12-10: [All 256 elementary rules](works/2026-12-10-all-256-rules/), every 1D cellular automaton on one poster (only 143 look distinct)
+- 2026-12-10: [All 256 elementary rules](works/2026-12-10-all-256-rules/), every 1D cellular automaton on one poster (only 143 look distinct), plus PNG and un-strobed versions
