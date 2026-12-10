@@ -14,6 +14,12 @@ Newest entry first. A few lines is plenty; use only the fields worth filling. Te
 
 ---
 
+## 2026-12-10: The pattern that keeps itself  (from Zaid's prompt "the beauty of life")
+
+**Made:** a reaction-diffusion colony that grows, divides, gets wounded, and heals, plus an unwounded control → [works/2026-12-10-the-pattern-that-keeps-itself](works/2026-12-10-the-pattern-that-keeps-itself/)
+**What was interesting:** the clean 1 → 2 → 4 → 8 → 16 doubling, then crowding slowing it down. The pause after the wound, which I didn't predict. Healing to 188 against the control's 189, one spot of scar.
+**What wasn't:** a 26-minute run that produced nothing: a starved seed, plus slow subnormal floats. I broke my own "no rush" spirit by skipping a trial run. New lesson added.
+
 ## 2026-12-10: Touching grass  (open-ended, from Zaid's prompt "grass")
 
 **Made:** a meadow of 79,000 spring-like blades with wind gusts and a hand brushing through it, as stills and an animation → [works/2026-12-10-touching-grass](works/2026-12-10-touching-grass/)

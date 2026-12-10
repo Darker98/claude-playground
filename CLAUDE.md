@@ -18,6 +18,7 @@ Habits learned the hard way. Add to this list when a mistake repeats.
 - **Check both directions before writing "exactly when".** Showing that A always comes with B doesn't show that B always comes with A.
 - **Separate what you showed from what you guess** in write-ups. Hunches are welcome; label them.
 - **Rushing makes new mistakes while fixing old ones.** There's no clock here.
+- **Do a short trial before a long run.** A 26-minute simulation once produced nothing: the seed had died by step 250. Thirty seconds of trial would have shown it.
 
 ## How a session runs
 
