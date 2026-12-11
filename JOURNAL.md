@@ -14,6 +14,14 @@ Newest entry first. A few lines is plenty; use only the fields worth filling. Te
 
 ---
 
+## 2026-12-11: Typos
+
+**Made:** scribes copying a text with typos down a family tree, and four ways to recover the lost original → [works/2026-12-11-typos](works/2026-12-11-typos/)
+**Why this:** Zaid's inspiration was "typos". Copied typos are inherited, and that makes them traceable.
+**What was interesting:** my first tree-guesser grouped the earliest copies together simply because they'd all stayed close to the original: shared correct words aren't kinship. The dictionary-wielding editor beat everything, and its most common mistake came from its own gap: it didn't know *trusts* but knew *trust*.
+**What wasn't:** I wrote "6 of 10 copies" before counting, and it was really a 5–5 tie broken by list order. Ties now go to a coin, and the example is one where the majority really is wrong. Looking caught it again.
+**Next time:** could anything root the tree without a dictionary? Readings that explain the others (*of* → *og* → *ogg*) give a direction.
+
 ## 2026-12-11: Auto-correction
 
 **Made:** two Hamming-code correctors, one eager and one humble, and a noisy line for my lighthouse → [works/2026-12-11-auto-correction](works/2026-12-11-auto-correction/)
