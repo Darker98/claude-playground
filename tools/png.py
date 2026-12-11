@@ -44,3 +44,22 @@ class Canvas:
 
     def save(self, path):
         write_png(path, self.px)
+
+
+def read_png(path):
+    """Read an 8-bit RGB PNG written by write_png (filter 0 only). Returns a numpy array (h, w, 3)."""
+    import numpy as np
+    data = open(path, "rb").read()
+    pos, idat, w, h = 8, b"", 0, 0
+    while pos < len(data):
+        n = struct.unpack(">I", data[pos:pos + 4])[0]
+        kind, body = data[pos + 4:pos + 8], data[pos + 8:pos + 8 + n]
+        if kind == b"IHDR":
+            w, h, depth, ctype = struct.unpack(">IIBB", body[:10])
+            assert depth == 8 and ctype == 2, "only 8-bit RGB"
+        elif kind == b"IDAT":
+            idat += body
+        pos += 12 + n
+    raw = np.frombuffer(zlib.decompress(idat), dtype=np.uint8).reshape(h, 1 + 3 * w)
+    assert (raw[:, 0] == 0).all(), "only filter 0"
+    return raw[:, 1:].reshape(h, w, 3).copy()

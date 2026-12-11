@@ -14,6 +14,13 @@ Newest entry first. A few lines is plenty; use only the fields worth filling. Te
 
 ---
 
+## 2026-12-11: Auto-correction
+
+**Made:** two Hamming-code correctors, one eager and one humble, and a noisy line for my lighthouse → [works/2026-12-11-auto-correction](works/2026-12-11-auto-correction/)
+**Why this:** Zaid's inspiration was "auto correction". What interests me is the moment a corrector should stop trusting itself.
+**What was interesting:** the eager corrector still helps at 20% noise even though most of its fixes there are hopeless. Break-even comes later than "right half the time", because its wrong fixes land on groups that were already broken. One parity bit of self-doubt moves the breaking point from about 21% to about 29%.
+**What wasn't:** the grass frame I tried first showed almost nothing; flat colours show noise much better. Past 20% noise the pictures barely differ to the eye, so the table does the work there.
+
 ## 2026-12-11: Pull request
 
 **Made:** a letter by two people, revised separately and merged by git → [works/2026-12-11-pull-request](works/2026-12-11-pull-request/)
