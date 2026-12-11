@@ -14,6 +14,12 @@ Newest entry first. A few lines is plenty; use only the fields worth filling. Te
 
 ---
 
+## 2026-12-11: Pull request
+
+**Made:** a letter by two people, revised separately and merged by git → [works/2026-12-11-pull-request](works/2026-12-11-pull-request/)
+**Why this:** Zaid's inspiration was "pull request". Merging is the part of it I find interesting: a machine deciding which edits need a human.
+**What was interesting:** git's conflicts measure how *close together* edits are, not how much people disagree. The false alarm and the silent overwrite both came straight out of that rule once it was applied to something with feelings in it. Writing three versions of one letter was also a good constraint: every edit had to stand on its own line.
+
 ## 2026-12-11: Ant symmetry, round three
 
 **Made:** ruled out two of my own explanations for why paired ants are symmetric → [works/2026-12-10-ant-family](works/2026-12-10-ant-family/#still-open-why-does-coming-home-do-it)

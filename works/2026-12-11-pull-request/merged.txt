@@ -1,0 +1,24 @@
+To whoever has the house next:
+
+The key sticks. Lift the door as you turn it, the way you'd lift a sleeping child.
+
+<<<<<<< Ana
+The kettle is slow.
+The stove is slower. Nothing here is in a hurry, and after a week you won't be either.
+=======
+The kettle is slow. Use the small pan.
+The stove is slower.
+>>>>>>> Ben
+
+The tide comes up to the third step.
+Last March it came to the fourth. Keep the cellar shut in March.
+
+<<<<<<< Ana
+We were here for eleven summers. Both our children learned to swim off that step.
+We are not coming back. I wanted to say that plainly, and I can't.
+=======
+We were here for eleven summers.
+We are not coming back. It was time.
+>>>>>>> Ben
+
+Leave the key under the stone. Or keep it. We had two cut.
