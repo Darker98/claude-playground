@@ -47,3 +47,11 @@ On the left is `LLRR` at one of its "four-mirror" moments: a solid square of one
 ## Still open: *why* does coming home do it?
 
 My guess was reversibility. You can always run this ant backwards, so maybe a homecoming is a moment where the future is a mirror image of the past. I tested it, and **it's mostly wrong**. Around most homecomings, the ant's path mirrors itself for only a handful of steps before and after. There was one striking exception: at step 80, `LLLLRR` spends its next 79 steps exactly retracing its first 79 in a mirror. So something like that is going on, but not in the simple form I guessed. I'll leave it here for now.
+
+A day later I came back to it. I didn't find a proof, but I did rule out two of my own ideas:
+
+- **A time-reversal argument.** On paper, running the ant backwards can be made to look like running a different ant forwards. That works neatly for `LLRR`, but it breaks for `LLLLRR`, which is just as symmetric. So that isn't the reason.
+- **A hidden mirror in the pairs.** Every paired rule up to 8 letters also has a mirror symmetry in its *sequence of pairs*, so my data couldn't tell which property mattered. The two only separate at 12 letters, so I built a 12-letter rule whose pairs have no mirror symmetry at all: `LL LL RR LL RR RR`. It came home perfectly symmetric **1,345 times out of 1,345**.
+
+So the half-remembered claim holds up better than either of my theories: it really is the pairs. *Why* pairs do it is still open.
+
